@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Campus Bookstore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+  <!--
+    Error 1 (shop.html, Line 6): rel="stylesheets" should be rel="stylesheet".
+    Error 2 (shop.html, Line 2-3): <head> and <html lang="en"> are in the wrong order.
+    Error 3 (shop.html, Line 10): <style> is inside <body> instead of <head>.
+    Error 4 (shop.html, Line 18): color=#1B4F72 should use colon, not equals sign.
+    Error 5 (shop.html, Line 20): Table id is "product" instead of "products".
+    Error 6 (shop.css, Line 2): 'Robotto' is spelled wrong; should be 'Roboto'.
+    Error 7 (shop.css, Line 4): "no repeat" needs a hyphen: no-repeat.
+    Error 8 (shop.css, Line 5): "bacground-position" is misspelled; should be background-position.
+    Error 9 (shop.css, Line 13): background-color: #333; is outside the ul block.
+    Error 10 (shop.css, Line 18): display: inline should be display: block for nav links.
+    Error 11 (shop.css, Line 23): li:a:hover is wrong syntax; should be li a:hover.
+    Error 12 (shop.css, Line 26): "collapsed" should be "collapse".
+    Error 13 (shop.css, Line 34): nth-child(2) only styles row 2; should be nth-child(even).
+    Error 14 (shop.css, Line 37): tr:hovered is wrong; should be tr:hover.
+    Error 15 (shop.css, Line 45): Missing semicolon after #f1f1f1.
+  -->
+
+  <header id="home">
+    <h1>Campus Bookstore</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a class="active" href="#home">Home</a></li>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="books">
+    <p>Textbooks, stationery and more for every student.</p>
+
+    <table id="products">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Category</th>
+          <th class="price-col">Price (RM)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Web Design Basics</td>
+          <td>Textbook</td>
+          <td class="price-col">45.00</td>
+        </tr>
+        <tr>
+          <td>A4 Notebook</td>
+          <td>Stationery</td>
+          <td class="price-col">6.50</td>
+        </tr>
+        <tr>
+          <td>USB Drive 32GB</td>
+          <td>Gadget</td>
+          <td class="price-col">25.00</td>
+        </tr>
+        <tr>
+          <td>Highlighter Set</td>
+          <td>Stationery</td>
+          <td class="price-col">9.90</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2026 Campus Bookstore</p>
+  </footer>
+
+</body>
+</html>

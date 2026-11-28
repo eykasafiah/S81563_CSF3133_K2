@@ -1,0 +1,114 @@
+/* General page layout */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  margin: 0;
+  padding: 20px;
+}
+
+section, footer {
+  background-color: #ffffff;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+}
+
+/* Header styling */
+header {
+  background-color: #154c79;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+header p {
+  margin: 6px 0 0 0;
+}
+
+/* Input and button styles */
+input[type="text"] {
+  padding: 8px 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+button {
+  background-color: #2b7bba;
+  color: #ffffff;
+  border: none;
+  padding: 9px 16px;
+  font-size: 0.95rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+button:hover {
+  background-color: #1b5685;
+}
+
+/* Arena and image sizing */
+.arena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 18px;
+  text-align: center;
+}
+
+.arena img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.vs-text {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Result and scoreboard */
+#result {
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+.scoreboard {
+  font-weight: bold;
+}
+
+/* History table styling */
+#history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+#history th,
+#history td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+#history th {
+  background-color: #154c79;
+  color: #ffffff;
+}
+
+/* Summary and footer */
+#summary {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}

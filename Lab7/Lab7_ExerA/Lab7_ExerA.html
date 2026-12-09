@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link External CSS (Part 2, Item 8) -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+      Errors Identified and Fixed in Original Code:
+      - Error 1 (CSS .banner): Used "position: static" instead of "position: relative", so the absolutely positioned banner text did not anchor properly over the banner container.
+      - Error 2 (CSS .banner-text): Used solid "background-color: rgb(0, 0, 0)" instead of a semi-transparent color such as "rgba(0, 0, 0, 0.55)".
+      - Error 3 (JS showSlides): Used getElementsByClassName("slides") instead of getElementsByClassName("slide"), so no slides were selected.
+      - Error 4 (JS showSlides): Used 1-based indexing "slides[slideIndex].style.display = 'block'" instead of "slides[slideIndex - 1].style.display = 'block'", causing an out-of-bounds/undefined error on the last slide.
+      - Error 5 (JS showSlides): Called "showSlides()" immediately inside setTimeout instead of passing a function reference "() => setTimeout(showSlides, 3000)" or "showSlides", causing immediate recursion/stack overflow.
+      - Error 6 (JS progress listener): Used getElementById("Join") with capital "J" instead of getElementById("join"), so clicking the button did nothing.
+      - Error 7 (JS progress bar width): Assigned numeric "progress" without "%" unit to "style.width", which is invalid CSS width syntax.
+      - Error 8 (JS collapsible selector): Used querySelector("collapsible") without a dot "." instead of querySelectorAll(".collapsible"), missing the class selector.
+      - Error 9 (JS collapsible toggle): Used assignment "=" ("panel.style.display = 'block'") inside the if-condition instead of comparison "===" ("panel.style.display === 'block'").
+    -->
+
+    <!-- Side Navigation Bar (Part 2, Item 5) -->
+    <nav class="sidenav" aria-label="Page Navigation">
+        <a href="#top-banner">Banner</a>
+        <a href="#slideshow-section">Slideshow</a>
+        <a href="#registration-section">Registration</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+
+        <!-- Banner with Transparent Overlay Text -->
+        <header id="top-banner" class="banner">
+            <!-- Gambar Banner: Sukarelawan Bersih Pantai -->
+            <img src="https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=1200&h=400" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </header>
+
+        <!-- Automatic Slideshow Section -->
+        <section id="slideshow-section" class="section-box">
+            <h2>Event Highlights</h2>
+            <div class="slideshow-container">
+                <!-- Slide 1: Beach Clean-up -->
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&h=400" alt="Beach clean-up">
+                    <div class="caption">Activity 1: Coastal & Beach Cleanup Campaign</div>
+                </div>
+                <!-- Slide 2: Tree Planting -->
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&h=400" alt="Tree planting">
+                    <div class="caption">Activity 2: Campus Tree Planting & Reforestation</div>
+                </div>
+                <!-- Slide 3: Recycling Booth -->
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&h=400" alt="Recycling booth">
+                    <div class="caption">Activity 3: Recycling & Waste Separation Booth</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Volunteer Registration Progress Section (Part 2, Item 6) -->
+        <section id="registration-section" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <div class="button-group">
+                <button type="button" id="join">Join as Volunteer</button>
+                <button type="button" id="resetBtn">Reset</button>
+            </div>
+            <p id="statusMessage" aria-live="polite"></p>
+        </section>
+
+        <!-- Frequently Asked Questions Section (Part 2, Item 7) -->
+        <section id="faq-section" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button type="button" class="collapsible">What should I bring to the event?</button>
+            <div class="content"><p>Please bring a reusable water bottle, cap or sun hat, and comfortable sports shoes.</p></div>
+
+            <button type="button" class="collapsible">Will e-certificates or merit points be provided?</button>
+            <div class="content"><p>Yes, verified volunteers who complete the session will receive merit points and a digital certificate.</p></div>
+        </section>
+
+    </main>
+
+    <!-- Link External JavaScript (Part 2, Item 8) -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>

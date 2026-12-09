@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atikah Safiah | Personal Portfolio</title>
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Profile Card Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 6. Top Page Scroll Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- 3. Side Navigation Bar -->
+    <nav class="sidenav">
+        <a href="#hero"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="#gallery"><i class="fas fa-images"></i><span>Slideshow</span></a>
+        <a href="#about"><i class="fas fa-user"></i><span>About Me</span></a>
+        <a href="#faq"><i class="fas fa-question-circle"></i><span>FAQ</span></a>
+        <a href="#join"><i class="fas fa-envelope"></i><span>Connect</span></a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+
+        <!-- 1. Transparent Image Text (Hero Section) -->
+        <section id="hero" class="hero-section">
+            <div class="transparent-text-box">
+                <h1>HI, I'M ATIKAH SAFIAH</h1>
+                <p>Computer Science Undergraduate Student Portfolio</p>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="section-block">
+            <h2>Featured Projects & Gallery</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="https://picsum.photos/id/180/900/400" alt="Web Interface Design">
+                    <div class="caption">01 / Multi-Page E-Commerce Website & UI Prototype</div>
+                </div>
+                <div class="slide fade">
+                    <img src="https://picsum.photos/id/0/900/400" alt="Software Development">
+                    <div class="caption">02 / System & Java Application</div>
+                </div>
+                <div class="slide fade">
+                    <img src="https://picsum.photos/id/119/900/400" alt="Multimedia Project">
+                    <div class="caption">03 / Circuit City Interactive Digital e-Book</div>
+                </div>
+            </div>
+            <!-- Slideshow Indicator Dots -->
+            <div class="dots-container">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card & 6. Interactive Skill Progress Bars -->
+        <section id="about" class="section-block">
+            <h2>About Me & Technical Skills</h2>
+            <div class="about-grid">
+                <!-- Profile Card (Using ika.jpeg) -->
+                <div class="profile-card">
+                    <img src="ika.jpeg" alt="Atikah Safiah Profile Photo" class="profile-img">
+                    <h3>Atikah Safiah</h3>
+                    <p class="title">Bachelor Computer Science Student @ UMT</p>
+                    <p class="bio">Driven by curiosity, creativity and a passion for digital innovation.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Interactive Skill Progress Bar Card -->
+                <div class="skills-card">
+                    <h3>Coursework & Technical Proficiency</h3>
+                    <p>HTML5 & CSS3 Interface Design</p>
+                    <div class="skill-bar-bg">
+                        <div class="skill-bar-fill" style="width: 50%;">50%</div>
+                    </div>
+
+                    <p>Java & Object-Oriented Programming</p>
+                    <div class="skill-bar-bg">
+                        <div class="skill-bar-fill" style="width: 65%;">65%</div>
+                    </div>
+
+                    <p>JavaScript & Interactive DOM</p>
+                    <div class="skill-bar-bg">
+                        <div class="skill-bar-fill" id="jsSkillBar" style="width: 60%;">60%</div>
+                    </div>
+
+                    <button id="boostProgressBtn" class="btn-secondary">Level Up JS Skill (+5%)</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section (FAQs) -->
+        <section id="faq" class="section-block">
+            <h2>More About My Work</h2>
+            
+            <button class="collapsible">What tools and languages do I use?</button>
+            <div class="collapsible-content">
+                <p>I work with HTML, CSS, JavaScript, Java, and MySQL, alongside design and diagramming tools like Figma, Canva, Draw.io, and Visual Paradigm.</p>
+            </div>
+
+            <button class="collapsible">What am I currently studying?</button>
+            <div class="collapsible-content">
+                <p>I am currently pursuing a Bachelor of Computer Science (Mobile Computing) with Honours at Universiti Malaysia Terengganu (UMT). My studies focus on programming, software development, mobile computing, database management and system analysis.</p>
+            </div>
+
+            <button class="collapsible">How can we collaborate on a project?</button>
+            <div class="collapsible-content">
+                <p>Fill out the sign-up form below to connect with me for web design, UI prototyping, or coursework collaborations.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="join" class="form-image-section">
+            <form class="overlay-form" id="signupForm">
+                <h2>Get In Touch</h2>
+                <p>Sign up to connect or leave a collaboration request.</p>
+
+                <label for="username">Your Name</label>
+                <input type="text" id="username" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a password" required>
+
+                <button type="submit" class="btn-primary">Connect Now</button>
+                <p id="formMessage" class="form-feedback"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript Link -->
+    <script src="script.js"></script>
+</body>
+</html>
